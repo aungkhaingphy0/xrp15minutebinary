@@ -1,0 +1,17 @@
+__pycache__/
+*.csv
+# Ignore contents of 1m but not the folder
+1m/*
+# Except the gitkeep file
+!1m/.gitkeep
+
+results_session.json
+results_session_no_ema.json
+prediction_results.json
+776.json
+
+.gemini/
+.agent/
+task.md
+implementation_plan.md
+walkthrough.md
